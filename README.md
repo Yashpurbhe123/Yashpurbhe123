@@ -30,7 +30,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
 
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
 <img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding Workspace Animation" />
 
@@ -87,7 +87,7 @@ Hey! I'm **Yash Purbhe** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
 
-## 🛠️ Tech Stack & Expertise
+<h2 align="center">🛠️ Tech Stack &amp; Expertise</h2>
 
 <table width="100%">
 <tr>
@@ -183,7 +183,7 @@ Hey! I'm **Yash Purbhe** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
 
-## 📊 GitHub Analytics
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
