@@ -1,219 +1,226 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a3a6b,100:1560BD&height=220&section=header&text=Yash%20Purbhe&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=🤖%20AIML%20Engineer%20·%20Deep%20Learning%20·%20NLP%20·%20Generative%20AI&descAlignY=58&descSize=16&descColor=7EB8F7" />
+<!-- ═══════════════ HERO BANNER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:122B54,100:1560BD&height=210&section=header&text=Yash%20Purbhe&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20(AI%2FML)%20%C2%B7%20GenAI%20%C2%B7%20Deep%20Learning%20%C2%B7%20Full-Stack%20Systems&descAlignY=60&descSize=16&descColor=7EB8F7" alt="Yash Purbhe Header Banner" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=1560BD&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Yash+%F0%9F%91%8B;Building+Intelligent+Systems+%F0%9F%A4%96;Deep+Learning+%7C+NLP+%7C+GenAI" alt="Typing SVG" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=yashpurbhe123&label=Profile+Views&color=1560BD&style=flat-square" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/yashpurbhe123?label=Followers&style=flat-square&color=1560BD" />
-&nbsp;
-<img src="https://img.shields.io/badge/Open%20To-Opportunities-1560BD?style=flat-square" />
-
-</div>
-
----
-
-### 🌟 About Me
-
-- 🔭 **Currently Working On:** End-to-end Machine Learning & GenAI Projects
-- 🌱 **Learning:** Large Language Models, RAG Pipelines & Advanced NLP Techniques
-- 💼 **Open To:** Internships, Research Collaborations & Full-Time AI/ML Roles
-- 💬 **Ask Me About:** Python, Machine Learning, Deep Learning & Data Analysis
-- 📝 **Writing:** Technical articles on AI/ML at [Medium](https://medium.com/@yashpurbhe123)
-- 📫 **Reach Me At:** [yashpurbhe123@gmail.com](mailto:yashpurbhe123@gmail.com)
-- 👨‍💻 **Explore My Work:** [GitHub Profile](https://github.com/Yashpurbhe123)
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpurbhe/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashpurbhe123@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashpurbhe123)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yashpurbhe123)
-
-
-</div>
-
----
-
-## 🚀 TECH STACK & EXPERTISE
-
-<!-- ═══════════════ ROW 1 — FULL WIDTH ═══════════════ -->
-
-<div align="center">
-
-### 🧠 AI & Machine Learning &nbsp;·&nbsp; 📊 Data Science & Analytics
-
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-1E3A8A?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-AA0000?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-00C853?style=for-the-badge)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-4B0082?style=for-the-badge)
-![Transfer Learning](https://img.shields.io/badge/Transfer_Learning-6A1B9A?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-00599C?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-FF1493?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-FF9800?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-1F77B4?style=for-the-badge)
-![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-FA0F00?style=for-the-badge&logo=jupyter&logoColor=white)
-
-</div>
-
-<!-- ═══════════ DIVIDER 1 ═══════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1561bd,100:1a3a6b&height=4&section=header" />
-
-<!-- ═══════════════ ROW 2 — 2 COLUMNS ═══════════════ -->
-
-<table border="0" cellspacing="0" cellpadding="12" width="100%">
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🎨 Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-000000?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-</td>
-<td width="1px" style="border-left: 2px solid #1561bd; padding:0;"></td>
-<td width="50%" valign="top" align="center">
-
-### ⚙️ Backend & API Development
-
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════ DIVIDER 2 ═══════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1561bd,100:1560BD&height=4&section=header" />
-
-<!-- ═══════════════ ROW 3 — 2 COLUMNS ═══════════════ -->
-
-<table border="0" cellspacing="0" cellpadding="12" width="100%">
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-
-</td>
-<td width="1px" style="border-left: 2px solid #1561bd; padding:0;"></td>
-<td width="50%" valign="top" align="center">
-
-### 🛠️ Tools & Dev Environment
-
-![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Shell Scripting](https://img.shields.io/badge/Shell_Scripting-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=yashpurbhe123&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=4A90D9&icon_color=4A90D9&text_color=ffffff" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yashpurbhe123&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=4A90D9&text_color=ffffff&langs_count=8" alt="Top Languages" />
-
-</div>
-
-<div align="center">
-
-<img width="50%" src="https://streak-stats.demolab.com/?user=yashpurbhe123&theme=dark&hide_border=true&background=0D1117&stroke=4A90D9&ring=4A90D9&fire=4A90D9&currStreakLabel=4A90D9" alt="GitHub Streak" />
-
-</div>
-
----
-
-<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
-
-
-## 🏆 Achievements & Highlights
-
-<div align="center">
-
-<table border="0" cellspacing="0" cellpadding="16" width="100%">
-<tr>
-<td align="center" width="25%">
-  <img src="https://img.shields.io/badge/🚀_NASA-Hackathon_Finalist-0B3D91?style=for-the-badge" /><br/>
-  <sub>Space Apps Challenge</sub>
-</td>
-<td align="center" width="25%">
-  <img src="https://img.shields.io/badge/🌐_Google-Hackathon_Finalist-4285F4?style=for-the-badge" /><br/>
-  <sub>Google Developer Challenge</sub>
-</td>
-<td align="center" width="25%">
-  <img src="https://img.shields.io/badge/☁️_Google_Cloud-Skill_Boost-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /><br/>
-  <sub>20+ Course & Lab Badges</sub>
-</td>
-<td align="center" width="25%">
-  <img src="https://img.shields.io/badge/📝_Technical-Blogger-12100E?style=for-the-badge&logo=medium&logoColor=white" /><br/>
-  <sub>AI/ML Articles on Medium</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yashpurbhe123&bg_color=0D1117&color=4A90D9&line=1560BD&point=7EB8F7&area=true&hide_border=true" alt="Contribution Graph" />
-
-</div>
-
----
-
-<div align="center">
-
-**If you find my work helpful, consider giving a ⭐ — it means a lot!**
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7EB8F7&center=true&vCenter=true&width=580&lines=I+build+AI+that+actually+ships.+%F0%9F%9A%80;NASA+Space+Apps+Global+Nominee+(2025);Google+GenAI+Top+10+%7C+IJPPM+Published+Author;Turning+LLMs+%26+Deep+Learning+into+Real+Products" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<div align="center">
+<img src="https://komarev.com/ghpvc/?username=yashpurbhe123&label=Profile+Views&color=1560BD&style=flat-square" alt="Profile Views" />
+&nbsp;
+<img src="https://img.shields.io/github/followers/yashpurbhe123?label=Followers&style=flat-square&color=1560BD" alt="GitHub Followers" />
+&nbsp;
+<img src="https://img.shields.io/badge/NASA_Space_Apps-Global_Nominee_(2025)-0B3D91?style=flat-square" alt="NASA Space Apps Global Nominee 2025" />
+&nbsp;
+<img src="https://img.shields.io/badge/Open_To-Full--Time_%7C_Research-1F6FEB?style=flat-square" alt="Open to Opportunities" />
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpurbhe/)
-[![Medium](https://img.shields.io/badge/Read_My_Articles-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yashpurbhe123)
-[![Gmail](https://img.shields.io/badge/Hire_Me-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white")](mailto:yashpurbhe123@gmail.com)
+<br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-1560BD?style=for-the-badge&logo=vercel&logoColor=white)](https://yashpurbhe.pages.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpurbhe/)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashpurbhe123)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yashpurbhe123)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yash_purbhe)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashpurbhe123@gmail.com)
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1560BD,50:1a3a6b,100:0D1117&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
+
+## 👨‍💻 About Me
+
+<table width="100%">
+<tr>
+<td width="60%" valign="middle">
+
+Hey! I'm **Yash** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML)** graduate who turns complex ML models into real, shipped products.
+
+- 🔭 **Building:** End-to-end AI/ML, GenAI & full-stack apps
+- 🌱 **Exploring:** LLMs, RAG pipelines & scalable APIs
+- 📄 **Research:** Published in *IJPPM* on EEG-based AI
+- 💼 **Open To:** Full-Time AI/ML & SWE roles
+- 📫 **Reach Me:** [yashpurbhe123@gmail.com](mailto:yashpurbhe123@gmail.com)
+
+</td>
+<td width="40%" align="center" valign="middle">
+  <img width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding Workspace Animation" />
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
+
+## 🏆 Achievements & Recognition
+
+<table width="100%">
+<tr>
+<td align="center" width="25%" valign="top">
+  <h3>🚀 Global Nominee</h3>
+  <strong>NASA Space Apps Challenge</strong><br/>
+  <sub>2025 Edition<br/>Planetary Seismic Detection</sub>
+</td>
+<td align="center" width="25%" valign="top">
+  <h3>🥇 Top 10 Track</h3>
+  <strong>Google GenAI Exchange</strong><br/>
+  <sub>Top 100 Overall · 2025<br/>Grand Finals, Bangalore</sub>
+</td>
+<td align="center" width="25%" valign="top">
+  <h3>🥉 3rd Place</h3>
+  <strong>IIM Rohtak — Organon</strong><br/>
+  <sub>Model Metrics Competition<br/>2025 National Edition</sub>
+</td>
+<td align="center" width="25%" valign="top">
+  <h3>📄 Published Paper</h3>
+  <strong>IJPPM Journal</strong><br/>
+  <sub>EEG-Driven AI Framework<br/>MDD Diagnosis Support</sub>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <sub>
+    <strong>Also:</strong> Grand Finalist — Quasar 3.0 (Top 50 of 500+ teams) &nbsp;·&nbsp;
+    20+ Google Cloud Skill Boost Badges &nbsp;·&nbsp;
+    Certified by IBM, NPTEL, Deloitte, BCG &amp; Tata Forage
+  </sub>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
+
+## 🛠️ Tech Stack & Expertise
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🧠 AI, Deep Learning & Computer Vision
+
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Keras](https://img.shields.io/badge/Keras-111827?style=for-the-badge&logo=keras&logoColor=D00000)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-111827?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
+![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-1A3A6B?style=for-the-badge)
+![VGG16 / EDSR](https://img.shields.io/badge/VGG16_%C2%B7_EDSR-1A3A6B?style=for-the-badge)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### ✨ GenAI, LLMs & NLP
+
+![LangChain](https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=langchain&logoColor=2DD4BF)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-111827?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![LLaMA 3.1](https://img.shields.io/badge/LLaMA_3.1-1A3A6B?style=for-the-badge)
+![GPT-4o](https://img.shields.io/badge/OpenAI_GPT--4o-1A3A6B?style=for-the-badge)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-1A3A6B?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-1A3A6B?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 📊 Data Science & Analytics
+
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=E2E8F0)
+![NumPy](https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![SciPy](https://img.shields.io/badge/SciPy-111827?style=for-the-badge&logo=scipy&logoColor=8CAAE6)
+![Plotly](https://img.shields.io/badge/Plotly-111827?style=for-the-badge&logo=plotly&logoColor=7B9CFF)
+![Jupyter](https://img.shields.io/badge/Jupyter-111827?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1A3A6B?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-1A3A6B?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-1A3A6B?style=for-the-badge)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🌐 Full-Stack & APIs
+
+![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-111827?style=for-the-badge&logo=django&logoColor=44B78B)
+![Flask](https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-111827?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🗄️ Databases & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=38BDF8)
+![Supabase](https://img.shields.io/badge/Supabase-111827?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### ☁️ Cloud, DevOps & Tools
+
+![AWS](https://img.shields.io/badge/AWS_(EC2_%C2%B7_S3)-1A3A6B?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-111827?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Shell](https://img.shields.io/badge/Bash-111827?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
+![Vercel](https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=yashpurbhe123&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7EB8F7&icon_color=4A90D9&text_color=C9D1D9" alt="Yash's GitHub Stats" />
+&nbsp;
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashpurbhe123&layout=compact&hide_border=true&bg_color=0D1117&title_color=7EB8F7&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+
+<br/><br/>
+
+<img width="62%" src="https://streak-stats.demolab.com/?user=yashpurbhe123&hide_border=true&background=0D1117&stroke=1560BD&ring=4A90D9&fire=7EB8F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7EB8F7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yashpurbhe123&bg_color=0D1117&color=7EB8F7&line=1560BD&point=7EB8F7&area=true&area_color=1560BD&hide_border=true" alt="Contribution Activity Graph" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
+
+<div align="center">
+
+### 🤝 Building something ambitious in AI/ML or GenAI? Let's talk!
+
+<sub>If you find my work helpful or inspiring, consider dropping a ⭐ on the repos — it really helps!</sub>
+
+<br/><br/>
+
+[![Visit Portfolio](https://img.shields.io/badge/Visit_Portfolio-1560BD?style=for-the-badge&logo=vercel&logoColor=white)](https://yashpurbhe.pages.dev)
+[![Let's Connect](https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpurbhe/)
+[![Read My Articles](https://img.shields.io/badge/Read_Articles-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yashpurbhe123)
+[![Hire Me](https://img.shields.io/badge/Hire_Me-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashpurbhe123@gmail.com)
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1560BD,50:122B54,100:0D1117&height=115&section=footer" alt="Footer Banner" />
+
+</div>
