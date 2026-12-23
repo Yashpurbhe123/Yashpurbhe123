@@ -32,47 +32,44 @@
 
 ## 👨‍💻 About Me
 
-<table width="100%">
-<tr>
-<td width="60%" valign="middle">
+<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding Workspace Animation" />
 
-Hey! I'm **Yash** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML)** graduate who turns complex ML models into real, shipped products.
+Hey! I'm **Yash Purbhe** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML)** graduate building AI that actually ships.
 
-- 🔭 **Building:** End-to-end AI/ML, GenAI & full-stack apps
+- 🔭 **Working On:** End-to-end AI/ML, GenAI & full-stack apps
 - 🌱 **Exploring:** LLMs, RAG pipelines & scalable APIs
 - 📄 **Research:** Published in *IJPPM* on EEG-based AI
+- 💬 **Ask Me About:** Python, ML, Deep Learning & FastAPI
+- 📍 **Based In:** Kalyan, Maharashtra, India
 - 💼 **Open To:** Full-Time AI/ML & SWE roles
 - 📫 **Reach Me:** [yashpurbhe123@gmail.com](mailto:yashpurbhe123@gmail.com)
 
-</td>
-<td width="40%" align="center" valign="middle">
-  <img width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding Workspace Animation" />
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
 
-## 🏆 Achievements & Recognition
+<h2 align="center">🏆 Achievements &amp; Recognition</h2>
 
-<table width="100%">
+<div align="center">
+
+<table>
 <tr>
-<td align="center" width="25%" valign="top">
+<td align="center" width="215" valign="middle">
   <h3>🚀 Global Nominee</h3>
-  <strong>NASA Space Apps Challenge</strong><br/>
+  <strong>NASA Space Apps</strong><br/>
   <sub>2025 Edition<br/>Planetary Seismic Detection</sub>
 </td>
-<td align="center" width="25%" valign="top">
+<td align="center" width="215" valign="middle">
   <h3>🥇 Top 10 Track</h3>
   <strong>Google GenAI Exchange</strong><br/>
   <sub>Top 100 Overall · 2025<br/>Grand Finals, Bangalore</sub>
 </td>
-<td align="center" width="25%" valign="top">
+<td align="center" width="215" valign="middle">
   <h3>🥉 3rd Place</h3>
   <strong>IIM Rohtak — Organon</strong><br/>
   <sub>Model Metrics Competition<br/>2025 National Edition</sub>
 </td>
-<td align="center" width="25%" valign="top">
+<td align="center" width="215" valign="middle">
   <h3>📄 Published Paper</h3>
   <strong>IJPPM Journal</strong><br/>
   <sub>EEG-Driven AI Framework<br/>MDD Diagnosis Support</sub>
@@ -80,13 +77,13 @@ Hey! I'm **Yash** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML)** gra
 </tr>
 </table>
 
-<p align="center">
-  <sub>
-    <strong>Also:</strong> Grand Finalist — Quasar 3.0 (Top 50 of 500+ teams) &nbsp;·&nbsp;
-    20+ Google Cloud Skill Boost Badges &nbsp;·&nbsp;
-    Certified by IBM, NPTEL, Deloitte, BCG &amp; Tata Forage
-  </sub>
-</p>
+<sub>
+  <strong>Also:</strong> Grand Finalist — Quasar 3.0 (Top 50 of 500+ teams) &nbsp;·&nbsp;
+  20+ Google Cloud Skill Boost Badges &nbsp;·&nbsp;
+  Certified by IBM, NPTEL, Deloitte, BCG &amp; Tata Forage
+</sub>
+
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1560BD,100:0D1117&height=3&section=header" alt="" />
 
@@ -212,14 +209,13 @@ Hey! I'm **Yash** — a **Software Developer (AI/ML)** & **B.E. CSE (AIML)** gra
 
 <sub>If you find my work helpful or inspiring, consider dropping a ⭐ on the repos — it really helps!</sub>
 
-<br/><br/>
+<br/>
 
 [![Visit Portfolio](https://img.shields.io/badge/Visit_Portfolio-1560BD?style=for-the-badge&logo=vercel&logoColor=white)](https://yashpurbhe.pages.dev)
 [![Let's Connect](https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpurbhe/)
 [![Read My Articles](https://img.shields.io/badge/Read_Articles-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yashpurbhe123)
 [![Hire Me](https://img.shields.io/badge/Hire_Me-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashpurbhe123@gmail.com)
 
-<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1560BD,50:122B54,100:0D1117&height=115&section=footer" alt="Footer Banner" />
 
